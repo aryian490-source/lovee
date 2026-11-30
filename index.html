@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> ❤️❤️❤️❤️❤️❤️❤️ </title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
+
+<div id="gate">
+  <form id="gateForm" autocomplete="off">
+    <input id="nm" type="text" placeholder="Apna naam likho" autocapitalize="words" autocomplete="off" spellcheck="false">
+    <button type="submit">Enter</button>
+  </form>
+  <p id="deny" class="hidden">🚫 Website not available for you</p>
+</div>
+
+<button id="music" title="Music">🎵</button>
+
+<main id="site" class="hidden">
+  <section class="hero">
+    <div class="spacer"></div>
+    <h2 class="title3d">Sakshi</h2>
+    <p class="sub">Meri sabse pyaari, sabse cute ,sabse khaas ❤️</p>
+    <p class="hint">Heart ko ghumao (drag karo) • neeche scroll karo ⬇</p>
+  </section>
+
+  <section>
+    <h3>Humari Kahani 📖</h3>
+    <div class="cards">
+      <div class="card tilt"><span>1️⃣</span><h4>Pehli Mulaqat</h4><p>Kismat ne humein milaya, aur tum itni cute thi ki main bhool gaya kya bolna tha 😅</p></div>
+      <div class="card tilt"><span>2️⃣</span><h4>Wo Raat 🌙</h4><p>Andhera tha, tum dar gayi thi, aur tumne seedha mera haath pakad liya. Bas, wahin se meri life set! 🤝</p></div>
+      <div class="card tilt"><span>3️⃣</span><h4>Ab Tak</h4><p>Us raat ke baad tum mera haath chhodti hi nahi, aur main chhudwana bhi nahi chahta 😌</p></div>
+    </div>
+  </section>
+
+  <section id="night">
+    <h3>Wo Raat Dobara Jiyein? 👻</h3>
+    <p>Light band karo aur dekho Sakshi ka kya hota hai 😂</p>
+    <div class="row">
+      <button id="light">🌙 Light band karo</button>
+      <button id="hold" class="hidden">🤝 Haath pakdo</button>
+    </div>
+    <div class="meter"><div id="fear"></div></div>
+    <p id="fearTxt">Dar-o-meter: 0%</p>
+    <div id="ghost" class="hidden">👻</div>
+    <div id="holdMsg" class="hidden">Sakshi ne haath pakad liya! 🥹🤝 Ab koi bhoot nahi aayega 💪</div>
+  </section>
+
+  <section>
+    <h3>Hum Kitne Time Se Saath Hain? ⏳</h3>
+    <label>Hum kab mile the? <input type="date" id="date" value="2024-01-01"></label>
+    <div id="counter"></div>
+  </section>
+
+  <section>
+    <h3>Sakshi Quiz 🧠</h3>
+    <div id="quiz" class="card"></div>
+  </section>
+
+  <section>
+    <h3>Ek Zaroori Sawal 💍</h3>
+    <p class="big">Sakshi, hamesha mera haath pakdogi?</p>
+    <div class="row">
+      <button id="yes">Haan 💖</button>
+      <button id="no">Nahi 😈</button>
+    </div>
+  </section>
+
+  <section class="letterSec">
+    <h3>Tumhare Naam Ek Khat 💌</h3>
+    <p>Envelope par click karo</p>
+    <div class="env" id="env">
+      <div class="eback"></div>
+      <div class="flap"><span class="seal">💗</span></div>
+      <div class="efront"></div>
+    </div>
+    <div class="paper hidden" id="paper"><pre id="letter"></pre></div>
+  </section>
+  <footer>Made with ❤️ for Sakshi<br><label class="file">🎵 Apna gaana lagao <input type="file" id="pick" accept="audio/*" hidden></label></footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
